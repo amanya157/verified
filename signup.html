@@ -1,0 +1,53 @@
+<!-- SIGNUP PAGE -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up</title>
+  <style>
+    .signup {
+        padding: 3em 1em;
+        background: #f9f9f9;
+        text-align: center;
+    }
+    .signup h1 {
+        color: #0077b6;
+        margin-bottom: 1em;
+    }
+    .signup-form {
+        max-width: 500px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+    }
+    .signup-form input {
+        padding: 0.75em;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 1em;
+    }
+    .signup-form button {
+        background-color: #00b4d8;
+        color: white;
+        border: none;
+        padding: 0.75em;
+        border-radius: 4px;
+        font-size: 1em;
+        cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <section class="signup">
+    <h1>Create an Account</h1>
+    <form class="signup-form">
+      <input type="text" placeholder="Full Name" required />
+      <input type="email" placeholder="Email Address" required />
+      <input type="password" placeholder="Password" required />
+      <button type="submit">Sign Up</button>
+    </form>
+  </section>
+</body>
+</html>

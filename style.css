@@ -1,0 +1,172 @@
+/* --- General Styles --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* --- Navbar --- */
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1em;
+    background-color: #0077b6;
+    color: white;
+}
+.nav-links {
+    display: flex;
+    gap: 1em;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.menu-icon {
+    display: none;
+    font-size: 1.5em;
+}
+.signup-btn {
+    background-color: #00b4d8;
+    padding: 0.5em 1em;
+    border-radius: 5px;
+    color: white;
+}
+#menu-toggle {
+    display: none;
+}
+
+/* --- Hero Section --- */
+.hero {
+    background: #f0f8ff;
+    padding: 3em 1em;
+    text-align: center;
+}
+.hero h1 {
+    color: #0077b6;
+}
+.search-bar {
+    margin: 1em auto;
+    display: flex;
+    max-width: 400px;
+}
+.search-bar input {
+    flex: 1;
+    padding: 0.5em;
+}
+.search-bar button {
+    background-color: #00b4d8;
+    border: none;
+    color: white;
+    padding: 0.5em 1em;
+}
+
+/* --- Gallery --- */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1em;
+    padding: 2em;
+}
+.gallery img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* --- Why Us --- */
+.why-us {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1em;
+    padding: 2em;
+    background-color: #caf0f8;
+    text-align: center;
+}
+
+/* --- Courses --- */
+.courses {
+    padding: 2em;
+    background: #f8f9fa;
+    text-align: center;
+}
+.course-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1em;
+}
+.course-card img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+/* --- Instructors --- */
+.instructors {
+    padding: 2em;
+}
+.instructor-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1em;
+    text-align: center;
+}
+.instructor img {
+    width: 100%;
+    border-radius: 50%;
+    max-width: 150px;
+}
+
+/* --- Advanced Search --- */
+.advanced-search {
+    padding: 2em;
+    text-align: center;
+    background-color: #f0efeb;
+}
+.advanced-search select,
+.advanced-search input {
+    margin: 0.5em;
+    padding: 0.5em;
+}
+
+/* --- Footer --- */
+.footer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    background-color: #0077b6;
+    color: white;
+    padding: 2em;
+}
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.bottom-footer {
+    text-align: center;
+    background-color: #023e8a;
+    color: white;
+    padding: 1em;
+}
+
+/* --- Responsive Navbar --- */
+@media (max-width: 768px) {
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+        display: none;
+    }
+    #menu-toggle:checked + .menu-icon + .nav-links {
+        display: flex;
+    }
+    .menu-icon {
+        display: block;
+        cursor: pointer;
+    }
+}
